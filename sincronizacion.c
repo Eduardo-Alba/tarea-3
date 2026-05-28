@@ -1,14 +1,3 @@
-/*
- * Programa: sincronizacion.c
- * Autor: Eduardo
- * Curso: Sistemas Operativos
- * Descripcion: Demostracion de exclusion mutua mediante secciones criticas
- *              y semaforos POSIX. Cinco hilos incrementan una variable
- *              compartida 1000 veces cada uno. El resultado esperado es 5000.
- *
- * Compilacion: gcc -Wall -O2 -pthread sincronizacion.c -o sincronizacion
- * Ejecucion:   ./sincronizacion
- */
 
 #include <stdio.h>
 #include <stdlib.h>
